@@ -1,5 +1,6 @@
-Because LightningTip has to run all the time to connect the frontend and LND I recommend to start it on Linux with systemd. Your `.service` file could look like this:
+Because LightningTip has to run all the time to connect the frontend and LND I recommend to start it on Linux with systemd.
 
+Create a file called `lightningtip.service` in the directory `/etc/systemd/system/` with the following content:
 ```
 [Unit]
 Description=LightningTip service
@@ -17,4 +18,20 @@ RestartSec=60
 
 [Install]
 WantedBy=multi-user.target
+```
+
+To start LightningTip:
+```
+sudo systemctl start lightningtip
+```
+
+To stop it:
+```
+sudo systemctl stop lightningtip
+```
+
+To start it on boot:
+```
+sudo systemctl enable lightningtip
+
 ```
