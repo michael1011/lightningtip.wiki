@@ -1,4 +1,4 @@
-### Enable the LightningTip service via supervisor
+### Enable the LightningTip via supervisor
 
 Add a .conf file for `lightningtip` to `supervisor` as follows:
 ```
