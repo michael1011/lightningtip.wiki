@@ -34,7 +34,7 @@ Gets a new invoice from LND and in how many seconds it will expire
 ***
 
 ### EventSource
-Allows the browser to listen to settled invoices. `/eventsource` does not broadcast the invoices itself but the SHA256 hash of the invoice. [Please not that not all browsers support EventSource.](https://www.w3schools.com/html/html5_serversentevents.asp)
+Allows the browser to listen to settled invoices. `/eventsource` does not broadcast the invoices itself but the SHA256 hash of the invoice. [Please note that not all browsers support EventSource.](https://www.w3schools.com/html/html5_serversentevents.asp)
 
 * URL: `/eventsource`
 * Method: `GET`
